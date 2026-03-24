@@ -1,0 +1,2 @@
+# eaglercraft-server
+server
